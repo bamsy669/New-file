@@ -1,0 +1,11 @@
+{
+  "name": "auto-parts-workspace",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:frontend-only": "npm run dev:frontend-only --prefix frontend",
+    "dev:api": "npm run dev --prefix backend/api",
+    "dev:backend": "npm run dev --prefix backend/api",
+    "build:frontend": "npm run build --prefix frontend"
+  }
+}
