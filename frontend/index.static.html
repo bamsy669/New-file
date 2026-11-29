@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Auto Parts - Auto parts store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Auto Parts башкы бет">
+      <span class="brand-mark">AP</span>
+      <span>AUTO <b>PARTS</b></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a class="active" href="#" data-i18n="navHome">Башкы бет</a>
+      <a href="#catalog" data-i18n="navCatalog">Каталог</a>
+      <a href="#about" data-i18n="navAbout">Биз жөнүндө</a>
+      <a href="#contact" data-i18n="navContact">Байланыш</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn search-btn" type="button" aria-label="Издөө">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      </button>
+      <div class="language-menu">
+        <button class="language-btn" type="button" aria-expanded="false"><span id="currentLang">KY</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg>
+        </button>
+        <div class="language-options" role="menu">
+          <button type="button" data-lang="ky">Кыргызча</button>
+          <button type="button" data-lang="ru">Русский</button>
+          <button type="button" data-lang="en">English</button>
+        </div>
+      </div>
+      <button class="cart-btn" type="button" aria-label="Себет">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M3 4h2l2.7 11h10.8l2-7H6"/></svg>
+        <span data-i18n="cart">Себет</span>
+        <b id="cartCount">0</b>
+      </button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Премиум автозапчасть сервиси"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="eyebrow">ОРИГИНАЛДУУ & САПАТТУУ</p>
+        <h1 data-i18n="heroTitle">Сапаттуу запчастар <span>арзан баада!</span></h1>
+        <p class="hero-copy" data-i18n="heroCopy">Кепилденген сапат жана ыңгайлуу жеткирүү. Машинаңызга туура бөлүктү тап.</p>
+        <a class="cta" href="#catalog"><span data-i18n="cta">Каталогго өтүү</span><b>></b></a>
+      </div>
+      <div class="hero-stat">
+        <strong>12K+</strong>
+        <span data-i18n="products">товар</span>
+      </div>
+    </section>
+
+    <section class="search-bar" aria-label="Издөө">
+      <label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Товарды же артикулду издөө">
+      </label>
+      <button type="button" id="searchSubmit" data-i18n="search">Издөө</button>
+    </section>
+
+    <section class="section categories" id="catalog">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark" data-i18n="categoryEyebrow">АСПАПТАР ЖАНА БӨЛҮКТӨР</p>
+          <h2 data-i18n="categoryTitle">Категориялар</h2>
+        </div>
+        <a href="#products" data-i18n="allCategories">Баарын көрүү <span>></span></a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="all">
+          <span class="category-number">01</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><path d="M10 31h28l-3-11H13l-3 11Z"/><circle cx="16" cy="32" r="5"/><circle cx="34" cy="32" r="5"/><path d="M18 20l3-7h8l3 7M13 25h22"/></svg></div>
+          <strong data-i18n="catAll">Баары</strong><span data-i18n="catAllCount">12 840 товар</span>
+        </button>
+        <button class="category-card" data-category="engine">
+          <span class="category-number">02</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><path d="M14 16h20v19H14zM10 21h4v9h-4zM34 21h6v9h-6zM18 16v-5h12v5M21 11V7M30 16l5-5"/><circle cx="24" cy="26" r="5"/></svg></div>
+          <strong data-i18n="catEngine">Мотор запчастары</strong><span data-i18n="catEngineCount">2 540 товар</span>
+        </button>
+        <button class="category-card" data-category="brakes">
+          <span class="category-number">03</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8"/><path d="M24 8v8M24 32v8M8 24h8M32 24h8"/></svg></div>
+          <strong data-i18n="catBrakes">Тормоз системасы</strong><span data-i18n="catBrakesCount">1 820 товар</span>
+        </button>
+        <button class="category-card" data-category="suspension">
+          <span class="category-number">04</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><path d="M17 7h14v34H17zM21 13h6M21 35h6M17 19h14M17 29h14"/><circle cx="24" cy="24" r="3"/></svg></div>
+          <strong data-i18n="catSuspension">Ходовой бөлүк</strong><span data-i18n="catSuspensionCount">2 180 товар</span>
+        </button>
+        <button class="category-card" data-category="lights">
+          <span class="category-number">05</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><path d="M13 13c12 0 21 5 21 11S25 35 13 35V13Z"/><path d="M18 18h10M18 24h14M18 30h10"/></svg></div>
+          <strong data-i18n="catLights">Фаралар жана жарыктар</strong><span data-i18n="catLightsCount">940 товар</span>
+        </button>
+        <button class="category-card" data-category="filters">
+          <span class="category-number">06</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><path d="M12 8h24l-9 13v13l-6 6V21L12 8Z"/><path d="M17 13h14"/></svg></div>
+          <strong data-i18n="catFilters">Фильтрлер</strong><span data-i18n="catFiltersCount">1 460 товар</span>
+        </button>
+        <button class="category-card" data-category="battery">
+          <span class="category-number">07</span>
+          <div class="category-icon"><svg viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="22" rx="2"/><path d="M14 14V9h8v5M26 14V9h8v5M16 21v8M12 25h8M29 25h8"/></svg></div>
+          <strong data-i18n="catBattery">Аккумуляторлор</strong><span data-i18n="catBatteryCount">760 товар</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark" data-i18n="popularEyebrow">ЭҢ ТАЛАП КЫЛЫНЫП ЖАТКАНЫ</p>
+          <h2 data-i18n="popularTitle">Популярдуу товарлар</h2>
+        </div>
+        <div class="slider-actions">
+          <button type="button" class="round-btn" id="prevProduct" aria-label="Мурунку"><span><</span></button>
+          <button type="button" class="round-btn dark-btn" id="nextProduct" aria-label="Кийинки"><span>></span></button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="brakes">
+          <div class="product-image"><span class="badge" data-i18n="bestSeller">Хит сатуу</span><img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=800&q=85" alt="Авто тормоз колодкасы"><button class="favorite" type="button" aria-label="Сүйүктүүлөргө кошуу">?</button></div>
+          <div class="product-info"><p data-i18n="brakeBrand">BREMBO · ТОМOЗ СИСТЕМАСЫ</p><h3 data-i18n="brakeName">Томоз колодкасы Premium</h3><div class="product-bottom"><strong>8 900 <small>сом</small></strong><button class="add-cart" type="button" aria-label="Себетке кошуу">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="engine">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=85" alt="Мотор майы"><button class="favorite" type="button" aria-label="Сүйүктүүлөргө кошуу">?</button></div>
+          <div class="product-info"><p data-i18n="oilBrand">MOBIL 1 · МАСЛО</p><h3 data-i18n="oilName">Синтетикалык мотор майы 5W-40</h3><div class="product-bottom"><strong>4 250 <small>сом</small></strong><button class="add-cart" type="button" aria-label="Себетке кошуу">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="battery">
+          <div class="product-image"><span class="badge new" data-i18n="newBadge">Жаңы</span><img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=800&q=85" alt="Аккумулятор"><button class="favorite" type="button" aria-label="Сүйүктүүлөргө кошуу">?</button></div>
+          <div class="product-info"><p data-i18n="batteryBrand">VARTA · АККУМУЛЯТОР</p><h3 data-i18n="batteryName">Авто аккумулятор 75 Ah</h3><div class="product-bottom"><strong>12 500 <small>сом</small></strong><button class="add-cart" type="button" aria-label="Себетке кошуу">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="lights">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1610647752706-3bb12232b3ab?auto=format&fit=crop&w=800&q=85" alt="Авто фарасы"><button class="favorite" type="button" aria-label="Сүйүктүүлөргө кошуу">?</button></div>
+          <div class="product-info"><p data-i18n="lightBrand">HELLA · Жарык</p><h3 data-i18n="lightName">LED фара комплекти</h3><div class="product-bottom"><strong>16 800 <small>сом</small></strong><button class="add-cart" type="button" aria-label="Себетке кошуу">+</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reviews" id="about">
+      <div class="review-heading">
+        <p class="eyebrow dark" data-i18n="reviewsEyebrow">КАРДАРЛАР СЫРТКАРЫ</p>
+        <h2 data-i18n="reviewsTitle">Сапат, ишенимдин негизи</h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars">?????</div>
+          <blockquote data-i18n="reviewOne">Запчасть тез жетиштирилди жана машинага так туура келди. Качество алгачкы көз караштан эле чоң.</blockquote>
+          <div class="review-author"><span>АК</span><div><strong data-i18n="authorOne">Айбек К.</strong><small data-i18n="verified">Текшерилген кардар</small></div></div>
+        </article>
+        <article class="review-card featured">
+          <div class="stars">?????</div>
+          <blockquote data-i18n="reviewTwo">Колдоо кызматы чоң жардам берди. Артикулду берип, туура товардын варианттарын сунушташты.</blockquote>
+          <div class="review-author"><span>ДС</span><div><strong data-i18n="authorTwo">Диана С.</strong><small data-i18n="verified">Текшерилген кардар</small></div></div>
+        </article>
+        <article class="review-card">
+          <div class="stars">?????</div>
+          <blockquote data-i18n="reviewThree">Баасы келишимдүү, реалдуу товарду алдым. Эми запчастьти ушул жерден алам.</blockquote>
+          <div class="review-author"><span>ТМ</span><div><strong data-i18n="authorThree">Тимур М.</strong><small data-i18n="verified">Текшерилген кардар</small></div></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">AP</span><span>AUTO <b>PARTS</b></span></a>
+    <p data-i18n="footer">Сапаттуу автозапчастар — өзүңүздүн машинаңыз үчүн эң жакшы чечим.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

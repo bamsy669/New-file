@@ -1,6 +1,3 @@
-﻿[submodule "backend"]
+[submodule "backend"]
   path = backend
   url = https://github.com/bamsy669/Auto-sports.git
-[submodule "frontend"]
-  path = frontend
-  url = https://github.com/bamsy669/Auto-.git
